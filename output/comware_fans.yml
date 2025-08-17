@@ -1,0 +1,19 @@
+# WARNING: This file was auto-generated using snmp_exporter generator, manual changes will be lost.
+modules:
+  comware_fans:
+    walk:
+    - 1.3.6.1.4.1.25506.8.35.9.1.1
+    metrics:
+    - name: hh3cDevMFanStatus
+      oid: 1.3.6.1.4.1.25506.8.35.9.1.1.1.2
+      type: EnumAsStateSet
+      help: 'Fan status: active (1), deactive (2) not installed (3) and unsupported
+        (4) - 1.3.6.1.4.1.25506.8.35.9.1.1.1.2'
+      indexes:
+      - labelname: hh3cDevMFanNum
+        type: gauge
+      enum_values:
+        1: active
+        2: deactive
+        3: not-install
+        4: unsupport

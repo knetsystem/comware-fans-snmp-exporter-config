@@ -1,0 +1,13 @@
+modules:
+  comware_fans:
+    walk:
+      - HH3C-LswDEVM-MIB::hh3cdevMFanStatusTable
+    overrides:
+      hh3cDevMFanStatus:        { type: EnumAsStateSet }
+      hh3cDevMFanNum:           { ignore: true }
+      hh3cDevMFanPosFrame:      { ignore: true }
+      hh3cDevMFanPosSlot:       { ignore: true }
+      hh3cDevMFanPosIndex:      { ignore: true }
+      hh3cDevMFanMaxSpeed:      { ignore: true }
+      hh3cDevMFanCurrentSpeed:  { ignore: true }
+
